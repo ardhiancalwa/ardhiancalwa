@@ -1,6 +1,4 @@
-# Hello, I'm Calwa.
-
-**Backend & Full-Stack Developer**
+# [![Hello, I'm Calwa — Backend & Full-Stack Developer](./calwa-hero.gif)](https://ardhiancalwa.vercel.app/)
 
 I build API-driven applications with PostgreSQL, explicit access rules, and automated tests. My approach is contract-first: define the data model, access policies, and API contracts before implementing application logic.
 
